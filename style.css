@@ -184,8 +184,6 @@ body{background:#0a0610}
 .sky{position:absolute;inset:-10% 0;will-change:transform;
   background:radial-gradient(70% 45% at 50% 78%,#8a1c24aa,transparent 70%),linear-gradient(#08050d,#26091380 55%,#42131a)}
 
-.sky::before{content:"";position:absolute;inset:0;background:url(images/the-resident-evil-4-10k-mm-1366x768.jpg) center 30%/cover;opacity:.38;mix-blend-mode:screen}
-
 .city{position:absolute;left:-5%;width:110%;bottom:-22vh;height:80vh;will-change:transform}
 
 .win{fill:#ffb347;animation:fl 5s infinite}
