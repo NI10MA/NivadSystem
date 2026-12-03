@@ -376,7 +376,7 @@ function run(){
   const budget = +$('budget').value;
   builds = findBuilds(budget, $('res').value);
   if (!builds.length){
-    $('msg').textContent = 'با این بودجه کیس کامل نمی‌شه. حداقل ۱۵ میلیون تومان لازمه.';
+    $('msg').textContent = 'با این بودجه کیس کامل نمی‌شه. حداقل 240 میلیون تومان لازمه.';
     $('alts').innerHTML = '';
     return;
   }
